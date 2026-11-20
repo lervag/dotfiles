@@ -13,7 +13,5 @@ windows:
       layout: even-horizontal
       panes:
         - editor:
-          - sleep 0.1
-          - clear
-          - nvim +"VimuxOpenRunner"
+          - nvim
         - tests:
