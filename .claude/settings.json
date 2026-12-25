@@ -68,6 +68,7 @@
   "enabledPlugins": {
     "typescript-lsp@claude-plugins-official": true,
     "rust-analyzer-lsp@claude-plugins-official": true
+    "nono@nolabs-ai": true
   },
   "tui": "fullscreen",
   "theme": "dark",
